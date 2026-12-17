@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <meta name='theme-color' content='#2563eb'>
+  <title>Expense Tracker</title>
+  <link rel='manifest' href='manifest.json'>
+  <link rel='apple-touch-icon' href='icons/icon-192.png'>
+  <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+  <main>
+    <h1>Expense Tracker</h1>
+    <div class='total'>Total: ₹<span id='total'>0</span></div>
+    <div class='form'>
+      <input id='title' placeholder='Title (e.g. Lunch)'>
+      <input id='amount' type='number' min='0' placeholder='Amount'>
+      <select id='category'>
+        <option>Food</option><option>Travel</option>
+        <option>Books</option><option>Other</option>
+      </select>
+      <button id='add'>Add</button>
+    </div>
+    <ul id='list'></ul>
+    <p id='status'></p>
+  </main>
+  <script src='app.js'></script>
+</body>
+</html>
